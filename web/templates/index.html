@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>TicTacToe — Local Web UI</h2>
+
+<div id="join" class="row">
+  <input id="username" placeholder="Enter username" class="textbox"/>
+  <button id="btnJoin">Join</button>
+</div>
+
+<div id="game" style="display:none">
+  <div class="row space-between">
+    <div id="status">Waiting…</div>
+    <div class="muted" id="who"></div>
+  </div>
+
+  <div id="board" class="board"></div>
+
+  <div class="row">
+    <button id="btnAI">AI (my turn)</button>
+    <button id="btnLeave" class="ghost">Leave</button>
+  </div>
+
+  <h4>Log</h4>
+  <pre id="log" class="log"></pre>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% endblock %}

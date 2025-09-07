@@ -1,0 +1,26 @@
+cat > .gitignore <<'EOF'
+# Java/Maven
+java/target/
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+
+# R & local libs
+r-lib/
+.Rhistory
+.Rproj.user/
+
+# Python venv (Flask)
+.venv/
+__pycache__/
+
+# DB & runtime
+db/game.db
+*.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
+EOF
